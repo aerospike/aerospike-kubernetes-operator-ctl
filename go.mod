@@ -1,6 +1,6 @@
 module github.com/aerospike/aerospike-kubernetes-operator-ctl
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/onsi/ginkgo/v2 v2.32.0
